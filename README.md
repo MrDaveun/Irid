@@ -1,16 +1,16 @@
+<img src="assets/irid-intro.webp" alt="irid" width="420" />
+
 # irid
 
-![irid](assets/irid-intro.webp)
+A cross-platform TUI tool for images in pure Rust.
 
-Ferramenta TUI multiplataforma para imagens em Rust puro.
-
-## Estrutura
+## Structure
 
 ```text
 .
 ├── assets/
 │   └── irid-intro.webp
 ├── src/
-│   └── <modulo>/mod.rs
+│   └── <module>/mod.rs
 └── README.md
 ```
