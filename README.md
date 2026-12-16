@@ -1,11 +1,16 @@
-<div align="center">
+# irid
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+![irid](assets/irid-intro.webp)
 
-  <h1>Built with AI Studio</h2>
+Ferramenta TUI multiplataforma para imagens em Rust puro.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Estrutura
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+```text
+.
+├── assets/
+│   └── irid-intro.webp
+├── src/
+│   └── <modulo>/mod.rs
+└── README.md
+```
