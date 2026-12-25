@@ -17,8 +17,15 @@
 
 ## Modules
 
-- **`resize`** (`src/resize/mod.rs`) — Resizes images (`resize`, `resize_default`) using `ResizeQuality` presets (`Low`, `Medium`, `High`, `UltraHigh`) mapped to `image::imageops::FilterType`, with default terminal character aspect adjustment (`0.5`, max `100` columns).
 - **`ascii`** (`src/ascii/mod.rs`) — Converts an image to grayscale ASCII art (`to_ascii`) using the density ramp `.:-=+*#%@`.
+- **`color`** (`src/color/mod.rs`) — Applies color filters (`apply`, `pb`, `tint`) via `Filter::BlackWhite` and `Filter::Tint { r, g, b }`.
+- **`info`** (`src/info/mod.rs`) — Reads image metadata (file name, size, format, EXIF-aware resolution) and camera EXIF tags (camera, lens, date taken, aperture, exposure, ISO, focal length) without decoding the full image.
+- **`resize`** (`src/resize/mod.rs`) — Resizes images (`resize`, `resize_default`) using `ResizeQuality` presets (`Low`, `Medium`, `High`, `UltraHigh`) mapped to `image::imageops::FilterType`, with default terminal character aspect adjustment (`0.5`, max `100` columns).
+
+## Dependencies
+
+- [`image`](https://crates.io/crates/image) (`0.25`) — Image decoding, header inspection, resizing, and pixel manipulation.
+- [`kamadak-exif`](https://crates.io/crates/kamadak-exif) (`0.6`, imported as `exif`) — Pure-Rust EXIF metadata parsing.
 
 ## Project Structure
 
@@ -29,9 +36,14 @@
 ├── src/
 │   ├── ascii/
 │   │   └── mod.rs         # Image-to-ASCII conversion
+│   ├── color/
+│   │   └── mod.rs         # Color filters (B&W, RGB tint)
+│   ├── info/
+│   │   └── mod.rs         # Image metadata and EXIF reader
 │   └── resize/
 │       └── mod.rs         # Image resizing with quality presets
 ├── .gitignore
+├── Cargo.toml
 ├── LICENSE
 └── README.md
 ```

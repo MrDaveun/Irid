@@ -1,0 +1,10 @@
+[package]
+name = "irid"
+version = "0.1.0"
+edition = "2021"
+description = "A cross-platform TUI tool for images, written in pure Rust."
+license = "MIT"
+
+[dependencies]
+image = "0.25"
+kamadak-exif = "0.6"
